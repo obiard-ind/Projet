@@ -12,9 +12,9 @@ Elle utilisera pour cela des **modèles**, qui reposent sur un ensemble de conve
 Un modèle repose sur un ensemble de notations permettant de **représenter**, **raisonner** et **communiquer**.
 
 L'année passée; vous avez vu le <u>modèle E-A</u> (Entité-Association), permettant de décire le schéma d'une base de données.
-Dans le cadre de ce cours, nous évoquerons l'<u>UML</u> comme ensemble de notations.  En particulier, nous détaillerons les [[1-Use Case |diagrammes de 'Use Case' (cas d'utilisation)]] afin de décrire notre Système d'Information (SI) du point de vue de ses acteurs et de la manière dont ils interagissent avec celui-ci.
+Dans le cadre de ce cours, nous évoquerons l'<u>UML</u> comme ensemble de notations.  En particulier, nous détaillerons les [diagrammes de 'Use Case' (cas d'utilisation)](1-Use%20Case.md) afin de décrire notre Système d'Information (SI) du point de vue de ses acteurs et de la manière dont ils interagissent avec celui-ci.
 
-![[uml-diagram-types.png]]
+![](attachments/uml-diagram-types.png)
 
 
 # Quelques outils

@@ -11,7 +11,7 @@ Ils seront également intégrés à la <u>documentation</u> du produit qui sera 
 ## Composants
 Dans un diagramme de Use Case, on identifiera 3 composants :
 
-![[UC-SystemeDeReservation 1.png]]
+![](attachments/UC-SystemeDeReservation%201.png)
 #### Les acteurs :
 Il s'agit d'entités (utilisateurs, mais aussi systèmes externes) qui interagissent avec le système; mais n'en font pas partie.  Ils sont représentés par un petit bonhomme identifié par son rôle (eg. 'acheteur', 'administrateur', 'vendeur', 'client',...)
 
@@ -20,13 +20,13 @@ Un acteur doit être vu comme un ensemble de rôles (eg. Vendeur, Administrateur
 C'est à partir d'eux que sont déclenchés les cas d'utilisation (use case) situés dans le système.
 Il sont les utilisateurs des fonctionnalités principales du système.
 
-![[acteurs.png]]
+![](attachments/acteurs.png)
 #### Le système : 
 Il peut être défini comme l'ensemble des fonctionnalités offertes par le système.
 
 Il est représenté à l'aide d'un rectangle qui délimite la frontière entre l'extérieur du système (où se trouvent les acteurs) et l'intérieur de celui-ci (où se trouvent les 'use case').  Il est identifié par son nom.
 
-![[UC-Systeme.png]]
+![](attachments/UC-Systeme.png)
 #### Les Use Case (UC) :
 Un Use Case (cas d'utilisation, en français), décrit une interaction complète avec le système dans l'intention d'atteindre un but précis.
 
@@ -39,7 +39,7 @@ Celui-ci exprime un besoin, et apporte une **plus-value** à l'utilisateur (eg. 
 Ils sont représentés sous forme d'ellipse contenant l'intention, le but à atteindre; et son reliés aux acteurs qui les utilisent.  
 Le libellé que les décrit est généralement une phrase courte commençant par un verbe.
 
-![[UC-UseCase.png]]
+![](attachments/UC-UseCase.png)
 
 # Etapes pour la modélisation
 **Rem** : nous nous limiterons ici à décrire les acteurs et les UC principaux uniquement.

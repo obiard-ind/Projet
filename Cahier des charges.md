@@ -9,7 +9,7 @@ Le cahier des charges est un document qui doit être établi en <u>collaboration
 
 Cette collaboration, souvent sous-estimée, est essentielle; car elle engage les différentes parties.
 
-![[gestion-projet-informatique.jpg]]
+![](attachments/gestion-projet-informatique.jpg)
 
 ## Lignes directrices :
 ### 1. Présentation du projet
@@ -54,9 +54,9 @@ Lister les fonctionnalités que l'on se propose d'implémenter.
 - Enregistrer une commande au comptoir
 
 ### 5. Modélisation
-[[0-Modelisation|Modéliser]] est fort utile pour communiquer avec le client et documenter un projet.
+[Modéliser](Modelisation/0-Modelisation.md) est fort utile pour communiquer avec le client et documenter un projet.
 Le modèle utilisé dépendra du point de vue adopté (avec qui parle-t'on : informaticien, manager,...), et de l'objectif poursuivi.
-Pour une communication avec un client autour des fonctionnalités du système et des acteurs en interaction avec celui-ci; on privilégiera plutôt un [[1-Use Case|diagramme de Use Case]].
+Pour une communication avec un client autour des fonctionnalités du système et des acteurs en interaction avec celui-ci; on privilégiera plutôt un [diagramme de Use Case](Modelisation/1-Use%20Case.md).
 
 ### 6. Contraintes techniques
 Dans un cahier des charges il est également d'usage d'identifier les technologies utilisées et d'en préciser les limites (mais également en expliquer les avantages) : langage, framework, base de donnée, OS supportés, licences requises,... 
